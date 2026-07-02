@@ -1,0 +1,8 @@
+Repository: erc721-nft-collection-hardhat
+Description: Production-grade ERC-721 NFT smart contract with full test suite and Docker support.
+Topics: portfolio-project
+
+GitHub Settings Updates:
+1. Go to https://github.com/Manirider/erc721-nft-collection-hardhat/settings
+2. Update the Description field to: Production-grade ERC-721 NFT smart contract with full test suite and Docker support.
+3. Add the following tags under Topics: portfolio-project
